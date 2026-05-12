@@ -1,0 +1,8 @@
+Repositorio: Imagina que es una carpeta especial donde Git guarda todos los archivos de tu proyecto y lleva un registro de cada cambio que haces.
+Es como una máquina del tiempo para tu código, permitiéndote ver y volver a versiones anteriores.                                                                                                         
+
+Commit: Piensa en un "commit" como tomar una instantánea o guardar un punto de control en tu proyecto. Cada vez que haces un commit, estás diciendo "hasta aquí, esto funciona y quiero guardar esta versión".
+Incluye un mensaje para que sepas qué cambios hiciste.
+
+Push: "Push" es la acción de enviar los commits que has guardado localmente en tu repositorio a un repositorio remoto, que suele estar en la nube (como GitHub o GitLab). 
+Es como subir tus cambios a un servidor para que otros puedan verlos y trabajar con ellos, o para tener una copia de seguridad.

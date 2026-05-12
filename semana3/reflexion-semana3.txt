@@ -1,0 +1,7 @@
+Es crucial que los proyectos de software mantengan un registro de cambios utilizando herramientas como Git,
+principalmente porque esto garantiza la trazabilidad y la colaboración eficiente. Git permite a los 
+desarrolladores llevar un control detallado de cada modificación realizada en el código, sabiendo quién hizo 
+qué, cuándo y por qué. Esto es invaluable para identificar el origen de errores, revertir a versiones anteriores 
+estables o experimentar con nuevas funcionalidades sin temor a perder el trabajo original. Además, facilita 
+enormemente el trabajo en equipo, ya que múltiples personas pueden contribuir al mismo proyecto de manera 
+simultánea, fusionando sus cambios de forma organizada y resolviendo conflictos con facilidad.
